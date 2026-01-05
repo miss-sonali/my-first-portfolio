@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Me</title>
+
+  <!-- Font -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <link rel="stylesheet" href="css/about.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <a href="about.html" class="brand">About Me</a>
+
+  <nav class="nav-tabs" id="navMenu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Me</a>
+    <a href="resume.html">My Resume</a>
+    <a href="projects.html">My Projects</a>
+  </nav>
+
+  <div class="nav-right">
+    <div class="social-icons">
+      <a href="https://github.com/miss-sonali"><i class="fab fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/sonali-kumari-ba586a399"><i class="fab fa-linkedin"></i></a>
+    </div>
+
+    <button class="hamburger" id="hamburger">
+      <i class="fas fa-bars"></i>
+    </button>
+  </div>
+</header>
+<!-- ABOUT ME -->
+<section class="about-container">
+  <div class="about-card slide-in">
+    <h1>About Me</h1>
+    <p>
+      I am a <strong>2nd year Computer Engineering student</strong> with a strong
+      interest in software development and problem-solving. I enjoy building
+      clean, efficient, and scalable applications with a focus on frontend
+      technologies.
+    </p>
+
+    <p>
+      Over the course of my academic journey, I have worked with technologies
+      like <strong>HTML, CSS, JavaScript, Python, and C</strong>, and I continuously
+      explore new tools to improve my engineering mindset and coding discipline.
+    </p>
+
+    <p>
+      I believe in writing code that is not only functional but also readable,
+      maintainable, and optimized. My goal is to grow into a well-rounded
+      software engineer who can contribute to real-world products.
+    </p>
+  </div>
+
+  <div class="about-stats fade-up">
+    <div class="stat">
+      <i class="fas fa-laptop-code"></i>
+      <h3>Frontend</h3>
+      <p>HTML, CSS, JS</p>
+    </div>
+
+    <div class="stat">
+      <i class="fas fa-brain"></i>
+      <h3>Problem Solving</h3>
+      <p>Logic & DSA Basics</p>
+    </div>
+
+    <div class="stat">
+      <i class="fas fa-user-graduate"></i>
+      <h3>Education</h3>
+      <p>2nd Year B.tech.</p>
+    </div>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <p><strong>Contact</strong></p>
+  <p>Mobile:  +91 6299100287</p>
+  <p>Email: sonali.kumaricsc620@gmail.com</p>
+  <p>Government Engineering College Lakhisarai, Bihar</p>
+</footer>
+
+<script>
+  const hamburger = document.getElementById("hamburger");
+  const navMenu = document.getElementById("navMenu");
+
+  hamburger.addEventListener("click", () => {
+    navMenu.classList.toggle("active");
+  });
+</script>
+
+</body>
+</html>

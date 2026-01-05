@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Projects</title>
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="css/projects.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <a href="projects.html" class="brand">My Projects</a>
+
+      <nav class="nav-tabs" id="navMenu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="resume.html">My Resume</a>
+        <a href="projects.html">My Projects</a>
+      </nav>
+
+      <div class="nav-right">
+        <div class="social-icons">
+          <a href="https://github.com/miss-sonali"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/sonali-kumari-ba586a399"><i class="fab fa-linkedin"></i></a>
+        </div>
+
+        <button class="hamburger" id="hamburger">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- PROJECTS -->
+    <section class="projects-section">
+      <h1 class="fade-up">Projects</h1>
+      <p class="subtitle fade-up">
+        Some of the work I have built during my learning journey
+      </p>
+
+      <div class="projects-grid">
+        <!-- CARD 1 -->
+        <div class="project-card fade-up">
+
+          <h3>Personal Portfolio Website</h3>
+          <span class="tech">HTML • CSS • JavaScript</span>
+          <p>
+            A responsive personal portfolio website showcasing my profile,
+            resume, projects, and contact information with a clean UI.
+          </p>
+          <a href="index.html" class="btn">View Project</a>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="project-card fade-up">
+
+          <h3>Simple Calculator</h3>
+          <span class="tech">HTML • CSS • JavaScript</span>
+          <p>
+            A basic calculator web application that performs arithmetic
+            operations with a user-friendly interface.
+          </p>
+          <a href="calculator.html" class="btn">View Project</a>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="project-card fade-up">
+
+          <h3>Food Receipt Bill Generator</h3>
+          <span class="tech">Python</span>
+          <p>
+            A Python-based program that generates itemized food bills and
+            calculates totals efficiently for small food businesses.
+          </p>
+          <a href="#" class="btn">View Project</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <p><strong>Contact</strong></p>
+      <p>Mobile:  +91 6299100287</p>
+      <p>Email: sonali.kumaricsc620@gmail.com</p>
+      <p>Government Engineering College Lakhisarai, Bihar</p>
+    </footer>
+
+    <script>
+      const hamburger = document.getElementById("hamburger");
+      const navMenu = document.getElementById("navMenu");
+
+      hamburger.addEventListener("click", () => {
+        navMenu.classList.toggle("active");
+      });
+    </script>
+  </body>
+</html>

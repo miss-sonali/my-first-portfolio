@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <a href="index.html" class="brand">My Portfolio</a>
+
+  <nav class="nav-tabs" id="navMenu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Me</a>
+    <a href="resume.html">My Resume</a>
+    <a href="projects.html">My Projects</a>
+  </nav>
+
+  <div class="nav-right">
+    <div class="social-icons">
+      <a href="https://github.com/miss-sonali"><i class="fab fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/sonali-kumari-ba586a399"><i class="fab fa-linkedin"></i></a>
+    </div>
+
+    <button class="hamburger" id="hamburger">
+      <i class="fas fa-bars"></i>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <!-- Overlay -->
+  <div class="hero-overlay"></div>
+
+  <div class="hero-text">
+    <h1 id="typing-text"></h1>
+    <p>Computer Science And Engineering with AI</p>
+    <a href="about.html" class="btn-glow">About Me</a>
+  </div>
+
+  <div class="hero-image">
+    <div class="profile-circle">
+      <img src="images/profile.png" alt="Profile Image">
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="skills">
+  <div class="skill-card">
+    <i class="fab fa-html5"></i>
+    <h3>HTML</h3>
+    <p>Semantic & accessible markup</p>
+  </div>
+
+  <div class="skill-card">
+    <i class="fab fa-css3-alt"></i>
+    <h3>CSS</h3>
+    <p>Responsive layouts & animations</p>
+  </div>
+
+  <div class="skill-card">
+    <i class="fab fa-python"></i>
+    <h3>Python</h3>
+    <p>Automation & backend logic</p>
+  </div>
+
+  <div class="skill-card">
+    <i class="fas fa-code"></i>
+    <h3>C</h3>
+    <p>Low-level programming basics</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p><strong>Contact</strong></p>
+  <p>Mobile: +91 6299100287</p>
+  <p>Email: sonali.kumaricsc620@gmail.com</p>
+  <p>Government Engineering College Lakhisarai, Bihar</p>
+</footer>
+
+<!-- JS -->
+<script>
+  // Typing effect
+  const text = "Hi, My name is Sonali...";
+  const target = document.getElementById("typing-text");
+  let i = 0;
+
+  function type() {
+    if (i < text.length) {
+      target.textContent += text.charAt(i++);
+      setTimeout(type, 80);
+    }
+  }
+  type();
+
+  // Mobile menu
+  document.getElementById("hamburger").addEventListener("click", () => {
+    document.getElementById("navMenu").classList.toggle("active");
+  });
+</script>
+
+
+</body>
+</html>
